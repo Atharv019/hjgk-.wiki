@@ -32,3 +32,9 @@
 ## problem definition
 "design an automatic spice mixing machine. Machine must not exceed the volume of 1 cubic feet , budget to build should not exceed Rs. 3500and machine must not weigh more than 2kgs.The machine should mix all the spices in definite proportions and give the desired masala."
 
+
+
+
+![WhatsApp Image 2022-12-30 at 15 20 39](https://user-images.githubusercontent.com/110340501/210085427-913747d9-5e19-4e80-a8ce-1688acb7c456.jpg)
+
+
