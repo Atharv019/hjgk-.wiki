@@ -35,6 +35,6 @@
 
 
 
-![WhatsApp Image 2022-12-30 at 15 20 39](https://user-images.githubusercontent.com/110340501/210085427-913747d9-5e19-4e80-a8ce-1688acb7c456.jpg)
+
 
 
